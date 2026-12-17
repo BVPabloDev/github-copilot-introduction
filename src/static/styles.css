@@ -93,7 +93,8 @@ section h3 {
 }
 
 .participants-list {
-  margin-left: 20px;
+  list-style: none;
+  margin: 0;
   color: #555;
   font-size: 14px;
 }
@@ -103,9 +104,44 @@ section h3 {
   overflow-wrap: anywhere;
 }
 
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.participant-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.delete-participant {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #ef9a9a;
+  border-radius: 50%;
+  color: #c62828;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.delete-participant:hover {
+  background: #ffebee;
+  border-color: #c62828;
+}
+
+.delete-participant:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
 .participants-list .participants-empty {
   list-style: none;
-  margin-left: -20px;
   color: #777;
   font-style: italic;
 }
